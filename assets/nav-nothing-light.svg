@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="30" viewBox="0 0 126 30" role="img" aria-label="Nothing v2.6">
+  <rect x="0.5" y="0.5" width="125" height="29" rx="5" fill="#ffffff" stroke="#bcc2cc" stroke-width="1"/>
+  <g transform="translate(12, 8.5)" fill="none" stroke="#616875" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1.5" y="2" width="10" height="7.5" rx="1.2"/><path d="M4.5 12h4M6.5 9.5V12"/>
+  </g>
+  <text x="30" y="19" font-family="ui-monospace, SFMono-Regular, &quot;JetBrains Mono&quot;, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.2" fill="#09090b">Nothing v2.6</text>
+</svg>
