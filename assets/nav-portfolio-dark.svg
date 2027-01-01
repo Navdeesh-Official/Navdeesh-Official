@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="104" height="30" viewBox="0 0 104 30" role="img" aria-label="Portfolio">
-  <rect x="0.5" y="0.5" width="103" height="29" rx="5" fill="#f4f4f5" stroke="#f4f4f5" stroke-width="1"/>
-  <g transform="translate(12, 8.5)" fill="none" stroke="#07080a" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="6.5" cy="6.5" r="5.2"/><path d="M1.3 6.5h10.4M6.5 1.3c1.6 1.5 2.4 3.2 2.4 5.2s-.8 3.7-2.4 5.2c-1.6-1.5-2.4-3.2-2.4-5.2s.8-3.7 2.4-5.2Z"/>
-  </g>
-  <text x="30" y="19" font-family="ui-monospace, SFMono-Regular, &quot;JetBrains Mono&quot;, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.2" fill="#07080a">Portfolio</text>
-</svg>
