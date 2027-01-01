@@ -81,10 +81,7 @@
 | :--- | :--- | :--- |
 | `MERGED` | **[fithisux/awesome-windows-foss](https://github.com/fithisux/awesome-windows-foss/pull/50)** | Added *Nothing* to SysTools |
 | `MERGED` | **[macnative/awesome-ai-desktop-apps](https://github.com/macnative/awesome-ai-desktop-apps/pull/10)** | Added *Nothing* to Agents and Automation |
-| `OPEN` | **[rafska/awesome-local-llm](https://github.com/rafska/awesome-local-llm/pull/585)** *(3.2k★)* | Added *Nothing* under Computer Use |
 | `OPEN` | **[reacher-z/Awesome-CUA](https://github.com/reacher-z/Awesome-CUA/pull/5302)** *(1.7k★)* | Curated native Windows desktop AI &amp; CUA agent entry |
-| `OPEN` | **[ranpox/awesome-computer-use](https://github.com/ranpox/awesome-computer-use/pull/116)** *(596★)* | Added *Nothing* to Projects |
-| `OPEN` | **[12britz/awesome-computer-use](https://github.com/12britz/awesome-computer-use/pull/33)** · **[awesome-desktop-ai-assistants](https://github.com/mihaiwillberich/awesome-desktop-ai-assistants/pull/22)** | Listed *Nothing* in desktop-native &amp; self-hosted indexes |
 | `AUDIT` | **[anomalyco/hex](https://github.com/anomalyco/hex/issues?q=author%3ANavdeesh-Official)** *(12.8k★)* | **21 engineering &amp; security issues** filed (**13 closed**) — Windows audio ducking, WinHTTP proxy, HICON leaks, ARM64 setup, WAV attenuation, SDK SSE starvation, X11 Escape grab &amp; mobile races |
 | `DOCS` | **[anomalyco/opencode](https://github.com/anomalyco/opencode/issues/10246)** *(238k★)* | Contributed presentation deck for documentation &amp; outreach |
 

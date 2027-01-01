@@ -170,13 +170,14 @@ def corner_marks(w: int, h: int, color: str, size: int = 8, inset: int = 1) -> s
 def fetch_live_data(nothing_downloads: int | None = None) -> tuple[dict[str, Any], dict[str, Any]]:
     now = dt.datetime.now(dt.timezone.utc)
     frm = (now - dt.timedelta(days=365)).replace(hour=0, minute=0, second=0, microsecond=0)
+    to = now.replace(hour=23, minute=59, second=59, microsecond=0)
     payload = json.dumps(
         {
             "query": GRAPHQL_QUERY,
             "variables": {
                 "login": "Navdeesh-Official",
                 "from": frm.strftime("%Y-%m-%dT%H:%M:%SZ"),
-                "to": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "to": to.strftime("%Y-%m-%dT%H:%M:%SZ"),
             },
         }
     )
@@ -505,7 +506,7 @@ def render_telemetry(stats: dict[str, Any], theme: str) -> str:
         (
             "UPSTREAM OSS",
             f"{stats['merged_prs']} + {stats['open_prs']}",
-            f"{stats['merged_prs']} merged · {stats['open_prs']} open PRs",
+            f"{stats['merged_prs']} merged · {stats['open_prs']} open PR" if stats["open_prs"] == 1 else f"{stats['merged_prs']} merged · {stats['open_prs']} open PRs",
             f"{stats['hex_issues']} hex issues ({stats['hex_closed']} closed)",
         ),
         (
